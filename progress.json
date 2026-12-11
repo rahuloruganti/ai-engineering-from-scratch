@@ -1,0 +1,4542 @@
+{
+  "started": "2026-12-12",
+  "placement_score": "4/31",
+  "placement": {
+    "P0": "1/2",
+    "P1": "1/3",
+    "P2": "0/3",
+    "P3": "0/2",
+    "P4": "0/1",
+    "P5": "0/2",
+    "P6": "0/1",
+    "P7": "0/2",
+    "P8": "0/1",
+    "P9": "0/1",
+    "P10": "0/2",
+    "P11": "2/2",
+    "P12": "0/1",
+    "P13": "0/2",
+    "P14": "0/2",
+    "P15": "0/1",
+    "P16": "0/1",
+    "P17": "0/1",
+    "P18": "0/1"
+  },
+  "recommended_start": "P0 Setup & Tooling",
+  "skipped_phases": [
+    11
+  ],
+  "schedule": {
+    "weekday": [
+      "06:30-07:30",
+      "18:00-19:00"
+    ],
+    "weekend": [
+      "09:00-11:00",
+      "15:00-17:00"
+    ]
+  },
+  "timezone": "Europe/Berlin",
+  "current_phase": 0,
+  "last_completed_lesson": null,
+  "phases": {
+    "0": {
+      "name": "Setup & Tooling",
+      "target_done": "2026-12-17",
+      "skipped": false,
+      "lessons": [
+        {
+          "name": "Dev Environment",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/00-setup-and-tooling/01-dev-environment/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Git & Collaboration",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/00-setup-and-tooling/02-git-and-collaboration/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "GPU Setup & Cloud",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/00-setup-and-tooling/03-gpu-setup-and-cloud/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "APIs & Keys",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/00-setup-and-tooling/04-apis-and-keys/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Jupyter Notebooks",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/00-setup-and-tooling/05-jupyter-notebooks/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Python Environments",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/00-setup-and-tooling/06-python-environments/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Docker for AI",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/00-setup-and-tooling/07-docker-for-ai/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Editor Setup",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/00-setup-and-tooling/08-editor-setup/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Data Management",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/00-setup-and-tooling/09-data-management/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Terminal & Shell",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/00-setup-and-tooling/10-terminal-and-shell/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Linux for AI",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/00-setup-and-tooling/11-linux-for-ai/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Debugging & Profiling",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/00-setup-and-tooling/12-debugging-and-profiling/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Python for AI Engineering",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/00-setup-and-tooling/13-python-for-ai-engineering/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        }
+      ]
+    },
+    "1": {
+      "name": "Math Foundations",
+      "target_done": "2026-12-26",
+      "skipped": false,
+      "lessons": [
+        {
+          "name": "Linear Algebra Intuition",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/01-linear-algebra-intuition/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Vectors, Matrices & Operations",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/02-vectors-matrices-operations/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Matrix Transformations & Eigenvalues",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/03-matrix-transformations/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Calculus for ML: Derivatives & Gradients",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/04-calculus-for-ml/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Chain Rule & Automatic Differentiation",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/05-chain-rule-and-autodiff/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Probability & Distributions",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/06-probability-and-distributions/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Bayes' Theorem & Statistical Thinking",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/07-bayes-theorem/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Optimization: Gradient Descent Family",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/08-optimization/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Information Theory: Entropy, KL Divergence",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/09-information-theory/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Dimensionality Reduction: PCA, t-SNE, UMAP",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/10-dimensionality-reduction/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Singular Value Decomposition",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/11-singular-value-decomposition/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Tensor Operations",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/12-tensor-operations/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Numerical Stability",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/13-numerical-stability/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Norms & Distances",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/14-norms-and-distances/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Statistics for ML",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/15-statistics-for-ml/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Sampling Methods",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/16-sampling-methods/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Linear Systems",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/17-linear-systems/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Convex Optimization",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/18-convex-optimization/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Complex Numbers for AI",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/19-complex-numbers/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "The Fourier Transform",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/20-fourier-transform/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Graph Theory for ML",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/21-graph-theory/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Stochastic Processes",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/22-stochastic-processes/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        }
+      ]
+    },
+    "2": {
+      "name": "ML Fundamentals",
+      "target_done": "2027-01-05",
+      "skipped": false,
+      "lessons": [
+        {
+          "name": "What Is Machine Learning",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/01-what-is-machine-learning/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Linear Regression from Scratch",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/02-linear-regression/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Logistic Regression & Classification",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/03-logistic-regression/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Decision Trees & Random Forests",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/04-decision-trees/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Support Vector Machines",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/05-support-vector-machines/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "KNN & Distance Metrics",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/06-knn-and-distances/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Unsupervised Learning: K-Means, DBSCAN",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/07-unsupervised-learning/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Feature Engineering & Selection",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/08-feature-engineering/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Model Evaluation: Metrics, Cross-Validation",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/09-model-evaluation/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Bias, Variance & the Learning Curve",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/10-bias-variance/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Ensemble Methods: Boosting, Bagging, Stacking",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/11-ensemble-methods/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Hyperparameter Tuning",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/12-hyperparameter-tuning/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "ML Pipelines & Experiment Tracking",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/13-ml-pipelines/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Naive Bayes",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/14-naive-bayes/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Time Series Fundamentals",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/15-time-series/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Anomaly Detection",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/16-anomaly-detection/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Handling Imbalanced Data",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/17-imbalanced-data/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Feature Selection",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/18-feature-selection/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "ML System Design — From Problem to Deployed Model",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/19-ml-system-design/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Monitoring Models in Production — Data Drift and Concept Drift",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/20-model-monitoring-and-drift/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Feature Stores and Training-Serving Skew",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/21-feature-stores-and-training-serving-skew/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        }
+      ]
+    },
+    "3": {
+      "name": "Deep Learning Core",
+      "target_done": "2027-01-10",
+      "skipped": false,
+      "lessons": [
+        {
+          "name": "The Perceptron: Where It All Started",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/03-deep-learning-core/01-the-perceptron/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Multi-Layer Networks & Forward Pass",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/03-deep-learning-core/02-multi-layer-networks/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Backpropagation from Scratch",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/03-deep-learning-core/03-backpropagation/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Activation Functions: ReLU, Sigmoid, GELU & Why",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/03-deep-learning-core/04-activation-functions/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Loss Functions: MSE, Cross-Entropy, Contrastive",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/03-deep-learning-core/05-loss-functions/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Optimizers: SGD, Momentum, Adam, AdamW",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/03-deep-learning-core/06-optimizers/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Regularization: Dropout, Weight Decay, BatchNorm",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/03-deep-learning-core/07-regularization/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Weight Initialization & Training Stability",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/03-deep-learning-core/08-weight-initialization/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Learning Rate Schedules & Warmup",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/03-deep-learning-core/09-learning-rate-schedules/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Build Your Own Mini Framework",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/03-deep-learning-core/10-mini-framework/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Introduction to PyTorch",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/03-deep-learning-core/11-intro-to-pytorch/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Introduction to JAX",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/03-deep-learning-core/12-intro-to-jax/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Debugging Neural Networks",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/03-deep-learning-core/13-debugging-neural-networks/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        }
+      ]
+    },
+    "4": {
+      "name": "Computer Vision",
+      "target_done": "2027-01-23",
+      "skipped": false,
+      "lessons": [
+        {
+          "name": "Image Fundamentals: Pixels, Channels, Color Spaces",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/01-image-fundamentals/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Convolutions from Scratch",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/02-convolutions-from-scratch/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "CNNs: LeNet to ResNet",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/03-cnns-lenet-to-resnet/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Image Classification",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/04-image-classification/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Transfer Learning & Fine-Tuning",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/05-transfer-learning/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Object Detection — YOLO from Scratch",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/06-object-detection-yolo/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Semantic Segmentation — U-Net",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/07-semantic-segmentation-unet/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Instance Segmentation — Mask R-CNN",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/08-instance-segmentation-mask-rcnn/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Image Generation — GANs",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/09-image-generation-gans/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Image Generation — Diffusion Models",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/10-image-generation-diffusion/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Stable Diffusion — Architecture & Fine-Tuning",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/11-stable-diffusion/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Video Understanding — Temporal Modeling",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/12-video-understanding/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "3D Vision: Point Clouds, NeRFs",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/13-3d-vision-nerf/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Vision Transformers (ViT)",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/14-vision-transformers/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Real-Time Vision: Edge Deployment",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/15-real-time-edge/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Build a Complete Vision Pipeline",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/16-vision-pipeline-capstone/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Self-Supervised Vision — SimCLR, DINO, MAE",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/17-self-supervised-vision/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Open-Vocabulary Vision — CLIP",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/18-open-vocab-clip/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "OCR & Document Understanding",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/19-ocr-document-understanding/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Image Retrieval & Metric Learning",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/20-image-retrieval-metric/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Keypoint Detection & Pose Estimation",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/21-keypoint-pose/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "3D Gaussian Splatting from Scratch",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/22-3d-gaussian-splatting/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Diffusion Transformers & Rectified Flow",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/23-diffusion-transformers-rectified-flow/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "SAM 3 & Open-Vocabulary Segmentation",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/24-sam3-open-vocab-segmentation/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Vision-Language Models (ViT-MLP-LLM)",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/25-vision-language-models/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Monocular Depth & Geometry Estimation",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/26-monocular-depth/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Multi-Object Tracking & Video Memory",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/27-multi-object-tracking/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "World Models & Video Diffusion",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/28-world-models-video-diffusion/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        }
+      ]
+    },
+    "5": {
+      "name": "NLP: Foundations to Advanced",
+      "target_done": "2027-02-04",
+      "skipped": false,
+      "lessons": [
+        {
+          "name": "Text Processing: Tokenization, Stemming, Lemmatization",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/01-text-processing/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Bag of Words, TF-IDF & Text Representation",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/02-bag-of-words-tfidf/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Word Embeddings: Word2Vec from Scratch",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/03-word-embeddings-word2vec/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "GloVe, FastText & Subword Embeddings",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/04-glove-fasttext-subword/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Sentiment Analysis",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/05-sentiment-analysis/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Named Entity Recognition (NER)",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/06-named-entity-recognition/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "POS Tagging & Syntactic Parsing",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/07-pos-tagging-parsing/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Text Classification — CNNs & RNNs for Text",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/08-cnns-rnns-for-text/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Sequence-to-Sequence Models",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/09-sequence-to-sequence/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Attention Mechanism — The Breakthrough",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/10-attention-mechanism/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Machine Translation",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/11-machine-translation/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Text Summarization",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/12-text-summarization/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Question Answering Systems",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/13-question-answering/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Information Retrieval & Search",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/14-information-retrieval-search/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Topic Modeling: LDA, BERTopic",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/15-topic-modeling/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Text Generation",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/16-text-generation-pre-transformer/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Chatbots: Rule-Based to Neural",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/17-chatbots-rule-to-neural/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Multilingual NLP",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/18-multilingual-nlp/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Subword Tokenization: BPE, WordPiece, Unigram, SentencePiece",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/19-subword-tokenization/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Structured Outputs & Constrained Decoding",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/20-structured-outputs-constrained-decoding/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "NLI & Textual Entailment",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/21-nli-textual-entailment/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Embedding Models Deep Dive",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/22-embedding-models-deep-dive/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Chunking Strategies for RAG",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/23-chunking-strategies-rag/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Coreference Resolution",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/24-coreference-resolution/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Entity Linking & Disambiguation",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/25-entity-linking/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Relation Extraction & Knowledge Graph Construction",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/26-relation-extraction-kg/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "LLM Evaluation: RAGAS, DeepEval, G-Eval",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/27-llm-evaluation-frameworks/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Long-Context Evaluation: NIAH, RULER, LongBench, MRCR",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/28-long-context-evaluation/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Dialogue State Tracking",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/29-dialogue-state-tracking/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        }
+      ]
+    },
+    "6": {
+      "name": "Speech & Audio",
+      "target_done": "2027-02-11",
+      "skipped": false,
+      "lessons": [
+        {
+          "name": "Audio Fundamentals: Waveforms, Sampling, FFT",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/01-audio-fundamentals",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Spectrograms, Mel Scale & Audio Features",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/02-spectrograms-mel-features",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Audio Classification",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/03-audio-classification",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Speech Recognition (ASR)",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/04-speech-recognition-asr",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Whisper: Architecture & Fine-Tuning",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/05-whisper-architecture-finetuning",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Speaker Recognition & Verification",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/06-speaker-recognition-verification",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Text-to-Speech (TTS)",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/07-text-to-speech",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Voice Cloning & Voice Conversion",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/08-voice-cloning-conversion",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Music Generation",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/09-music-generation",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Audio-Language Models",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/10-audio-language-models",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Real-Time Audio Processing",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/11-real-time-audio-processing",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Build a Voice Assistant Pipeline",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/12-voice-assistant-pipeline",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Neural Audio Codecs — EnCodec, SNAC, Mimi, DAC",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/13-neural-audio-codecs",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Voice Activity Detection & Turn-Taking",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/14-voice-activity-detection-turn-taking",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Streaming Speech-to-Speech — Moshi, Hibiki",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/15-streaming-speech-to-speech-moshi-hibiki",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Voice Anti-Spoofing & Audio Watermarking",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/16-anti-spoofing-audio-watermarking",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Audio Evaluation — WER, MOS, MMAU, Leaderboards",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/17-audio-evaluation-metrics",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        }
+      ]
+    },
+    "7": {
+      "name": "Transformers Deep Dive",
+      "target_done": "2027-02-17",
+      "skipped": false,
+      "lessons": [
+        {
+          "name": "Why Transformers: The Problems with RNNs",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive/01-why-transformers/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Self-Attention from Scratch",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive/02-self-attention-from-scratch/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Multi-Head Attention",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive/03-multi-head-attention/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Positional Encoding: Sinusoidal, RoPE, ALiBi",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive/04-positional-encoding/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "The Full Transformer: Encoder + Decoder",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive/05-full-transformer/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "BERT — Masked Language Modeling",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive/06-bert-masked-language-modeling/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "GPT — Causal Language Modeling",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive/07-gpt-causal-language-modeling/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "T5, BART — Encoder-Decoder Models",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive/08-t5-bart-encoder-decoder/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Vision Transformers (ViT)",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive/09-vision-transformers/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Audio Transformers — Whisper Architecture",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive/10-audio-transformers-whisper/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Mixture of Experts (MoE)",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive/11-mixture-of-experts/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "KV Cache, Flash Attention & Inference Optimization",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive/12-kv-cache-flash-attention/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Scaling Laws",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive/13-scaling-laws/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Build a Transformer from Scratch",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive/14-build-a-transformer-capstone/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Attention Variants — Sliding Window, Sparse, Differential",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive/15-attention-variants/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Speculative Decoding — Draft, Verify, Repeat",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive/16-speculative-decoding/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        }
+      ]
+    },
+    "8": {
+      "name": "Generative AI",
+      "target_done": "2027-02-23",
+      "skipped": false,
+      "lessons": [
+        {
+          "name": "Generative Models: Taxonomy & History",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/08-generative-ai/01-generative-models-taxonomy-history/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Autoencoders & VAE",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/08-generative-ai/02-autoencoders-vae/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "GANs: Generator vs Discriminator",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/08-generative-ai/03-gans-generator-discriminator/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Conditional GANs & Pix2Pix",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/08-generative-ai/04-conditional-gans-pix2pix/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "StyleGAN",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/08-generative-ai/05-stylegan/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Diffusion Models — DDPM from Scratch",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/08-generative-ai/06-diffusion-ddpm-from-scratch/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Latent Diffusion & Stable Diffusion",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/08-generative-ai/07-latent-diffusion-stable-diffusion/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "ControlNet, LoRA & Conditioning",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/08-generative-ai/08-controlnet-lora-conditioning/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Inpainting, Outpainting & Editing",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/08-generative-ai/09-inpainting-outpainting-editing/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Video Generation",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/08-generative-ai/10-video-generation/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Audio Generation",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/08-generative-ai/11-audio-generation/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "3D Generation",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/08-generative-ai/12-3d-generation/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Flow Matching & Rectified Flows",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/08-generative-ai/13-flow-matching-rectified-flows/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Evaluation: FID, CLIP Score",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/08-generative-ai/14-evaluation-fid-clip-score/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Visual Autoregressive Modeling (VAR): Next-Scale Prediction",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/08-generative-ai/19-visual-autoregressive-var/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        }
+      ]
+    },
+    "9": {
+      "name": "Reinforcement Learning",
+      "target_done": "2027-02-28",
+      "skipped": false,
+      "lessons": [
+        {
+          "name": "MDPs, States, Actions & Rewards",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/09-reinforcement-learning/01-mdps-states-actions-rewards/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Dynamic Programming",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/09-reinforcement-learning/02-dynamic-programming/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Monte Carlo Methods",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/09-reinforcement-learning/03-monte-carlo-methods/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Q-Learning, SARSA",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/09-reinforcement-learning/04-q-learning-sarsa/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Deep Q-Networks (DQN)",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/09-reinforcement-learning/05-dqn/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Policy Gradients — REINFORCE",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/09-reinforcement-learning/06-policy-gradients-reinforce/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Actor-Critic — A2C, A3C",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/09-reinforcement-learning/07-actor-critic-a2c-a3c/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "PPO",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/09-reinforcement-learning/08-ppo/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Reward Modeling & RLHF",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/09-reinforcement-learning/09-reward-modeling-rlhf/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Multi-Agent RL",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/09-reinforcement-learning/10-multi-agent-rl/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Sim-to-Real Transfer",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/09-reinforcement-learning/11-sim-to-real-transfer/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "RL for Games",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/09-reinforcement-learning/12-rl-for-games/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        }
+      ]
+    },
+    "10": {
+      "name": "LLMs from Scratch",
+      "target_done": "2027-03-12",
+      "skipped": false,
+      "lessons": [
+        {
+          "name": "Tokenizers: BPE, WordPiece, SentencePiece",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/01-tokenizers/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Building a Tokenizer from Scratch",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/02-building-a-tokenizer/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Data Pipelines for Pre-Training",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/03-data-pipelines/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Pre-Training a Mini GPT (124M)",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/04-pre-training-mini-gpt/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Distributed Training, FSDP, DeepSpeed",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/05-scaling-distributed/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Instruction Tuning — SFT",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/06-instruction-tuning-sft/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "RLHF — Reward Model + PPO",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/07-rlhf/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "DPO — Direct Preference Optimization",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/08-dpo/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Constitutional AI & Self-Improvement",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/09-constitutional-ai-self-improvement/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Evaluation — Benchmarks, Evals",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/10-evaluation/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Quantization: INT8, GPTQ, AWQ, GGUF",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/11-quantization/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Inference Optimization",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/12-inference-optimization/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Building a Complete LLM Pipeline",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/13-building-complete-llm-pipeline/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Open Models: Architecture Walkthroughs",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/14-open-models-architecture-walkthroughs/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Speculative Decoding and EAGLE-3",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/15-speculative-decoding-eagle3/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Differential Attention (V2)",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/16-differential-attention-v2/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Native Sparse Attention (DeepSeek NSA)",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/17-native-sparse-attention/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Multi-Token Prediction (MTP)",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/18-multi-token-prediction/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "DualPipe Parallelism",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/19-dualpipe-parallelism/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "DeepSeek-V3 Architecture Walkthrough",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/20-deepseek-v3-walkthrough/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Jamba — Hybrid SSM-Transformer",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/21-jamba-hybrid-ssm-transformer/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Async and Hogwild! Inference",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/22-async-hogwild-inference/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Speculative Decoding and EAGLE",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/25-speculative-decoding/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Gradient Checkpointing and Activation Recomputation",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/34-gradient-checkpointing/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        }
+      ]
+    },
+    "11": {
+      "name": "LLM Engineering",
+      "target_done": "SKIPPED",
+      "skipped": true,
+      "lessons": [
+        {
+          "name": "Prompt Engineering: Techniques & Patterns",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/01-prompt-engineering/",
+          "local": null,
+          "done": false,
+          "completed_on": null,
+          "skipped": true
+        },
+        {
+          "name": "Few-Shot, CoT, Tree-of-Thought",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/02-few-shot-cot/",
+          "local": null,
+          "done": false,
+          "completed_on": null,
+          "skipped": true
+        },
+        {
+          "name": "Structured Outputs",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/03-structured-outputs/",
+          "local": null,
+          "done": false,
+          "completed_on": null,
+          "skipped": true
+        },
+        {
+          "name": "Embeddings & Vector Representations",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/04-embeddings/",
+          "local": null,
+          "done": false,
+          "completed_on": null,
+          "skipped": true
+        },
+        {
+          "name": "Context Engineering",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/05-context-engineering/",
+          "local": null,
+          "done": false,
+          "completed_on": null,
+          "skipped": true
+        },
+        {
+          "name": "RAG: Retrieval-Augmented Generation",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/06-rag/",
+          "local": null,
+          "done": false,
+          "completed_on": null,
+          "skipped": true
+        },
+        {
+          "name": "Advanced RAG: Chunking, Reranking",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/07-advanced-rag/",
+          "local": null,
+          "done": false,
+          "completed_on": null,
+          "skipped": true
+        },
+        {
+          "name": "Fine-Tuning with LoRA & QLoRA",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/08-fine-tuning-lora/",
+          "local": null,
+          "done": false,
+          "completed_on": null,
+          "skipped": true
+        },
+        {
+          "name": "Function Calling & Tool Use",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/09-function-calling/",
+          "local": null,
+          "done": false,
+          "completed_on": null,
+          "skipped": true
+        },
+        {
+          "name": "Evaluation & Testing",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/10-evaluation/",
+          "local": null,
+          "done": false,
+          "completed_on": null,
+          "skipped": true
+        },
+        {
+          "name": "Caching, Rate Limiting & Cost",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/11-caching-cost/",
+          "local": null,
+          "done": false,
+          "completed_on": null,
+          "skipped": true
+        },
+        {
+          "name": "Guardrails & Safety",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/12-guardrails/",
+          "local": null,
+          "done": false,
+          "completed_on": null,
+          "skipped": true
+        },
+        {
+          "name": "Building a Production LLM App",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/13-production-app/",
+          "local": null,
+          "done": false,
+          "completed_on": null,
+          "skipped": true
+        },
+        {
+          "name": "Model Context Protocol (MCP)",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/14-model-context-protocol/",
+          "local": null,
+          "done": false,
+          "completed_on": null,
+          "skipped": true
+        },
+        {
+          "name": "Prompt Caching & Context Caching",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/15-prompt-caching/",
+          "local": null,
+          "done": false,
+          "completed_on": null,
+          "skipped": true
+        },
+        {
+          "name": "Agent State Machines — Graphs, Nodes, Checkpoints",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/16-langgraph-state-machines/",
+          "local": null,
+          "done": false,
+          "completed_on": null,
+          "skipped": true
+        },
+        {
+          "name": "Agent Framework Tradeoffs",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/17-agent-framework-tradeoffs/",
+          "local": null,
+          "done": false,
+          "completed_on": null,
+          "skipped": true
+        }
+      ]
+    },
+    "12": {
+      "name": "Multimodal AI",
+      "target_done": "2027-04-06",
+      "skipped": false,
+      "lessons": [
+        {
+          "name": "Vision Transformers and the Patch-Token Primitive",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/01-vision-transformer-patch-tokens/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "CLIP and Contrastive Vision-Language Pretraining",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/02-clip-contrastive-pretraining/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "BLIP-2 Q-Former as Modality Bridge",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/03-blip2-qformer-bridge/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Flamingo and Gated Cross-Attention",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/04-flamingo-gated-cross-attention/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "LLaVA and Visual Instruction Tuning",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/05-llava-visual-instruction-tuning/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Any-Resolution Vision — Patch-n'-Pack and NaFlex",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/06-any-resolution-patch-n-pack/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Open-Weight VLM Recipes: What Actually Matters",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/07-open-weight-vlm-recipes/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "LLaVA-OneVision: Single, Multi, Video",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/08-llava-onevision-single-multi-video/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Qwen-VL Family and Dynamic-FPS Video",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/09-qwen-vl-family-dynamic-fps/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "InternVL3 Native Multimodal Pretraining",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/10-internvl3-native-multimodal/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Chameleon Early-Fusion Token-Only",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/11-chameleon-early-fusion-tokens/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Emu3 Next-Token Prediction for Generation",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/12-emu3-next-token-for-generation/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Transfusion Autoregressive + Diffusion",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/13-transfusion-autoregressive-diffusion/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Show-o Discrete-Diffusion Unified",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/14-show-o-discrete-diffusion-unified/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Janus-Pro Decoupled Encoders",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/15-janus-pro-decoupled-encoders/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "MIO Any-to-Any Streaming",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/16-mio-any-to-any-streaming/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Video-Language Temporal Grounding",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/17-video-language-temporal-grounding/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Long-Video at Million-Token Context",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/18-long-video-million-token/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Audio-Language Models: Whisper to AF3",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/19-audio-language-whisper-to-af3/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Omni Models: Thinker-Talker Streaming",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/20-omni-models-thinker-talker/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Embodied VLAs: RT-2, OpenVLA, π0, GR00T",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/21-embodied-vlas-openvla-pi0-groot/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Document and Diagram Understanding",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/22-document-diagram-understanding/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "ColPali Vision-Native Document RAG",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/23-colpali-vision-native-rag/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Multimodal RAG and Cross-Modal Retrieval",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/24-multimodal-rag-cross-modal/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Multimodal Agents and Computer-Use (Capstone)",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/25-multimodal-agents-computer-use/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        }
+      ]
+    },
+    "13": {
+      "name": "Tools & Protocols",
+      "target_done": "2027-05-02",
+      "skipped": false,
+      "lessons": [
+        {
+          "name": "The Tool Interface",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/01-the-tool-interface/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Function Calling Deep Dive",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/02-function-calling-deep-dive/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Parallel and Streaming Tool Calls",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/03-parallel-and-streaming-tool-calls/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Structured Output",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/04-structured-output/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Tool Schema Design",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/05-tool-schema-design/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "MCP Fundamentals: Stateless Requests and JSON-RPC",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/06-mcp-fundamentals/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Building an MCP Server: Stateless Python and TypeScript",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/07-building-an-mcp-server/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Building an MCP Client: Discovery, Routing, and Dual-Era Fallback",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/08-building-an-mcp-client/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "MCP Transports: stdio and Stateless Streamable HTTP",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/09-mcp-transports/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "MCP Resources and Prompts: Addressable Context for Stateless Servers",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/10-mcp-resources-and-prompts/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "MCP Model Input: Sampling Migration and Stateless MRTR",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/11-mcp-sampling/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Explicit Scope and Stateless Elicitation",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/12-mcp-roots-and-elicitation/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "MCP Tasks Extension: Durable Work on a Stateless Core",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/13-mcp-async-tasks/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "MCP Apps on the Stateless Protocol",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/14-mcp-apps/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "MCP Security: Poisoned Metadata, Routing, and MRTR State",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/15-mcp-security-tool-poisoning/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "MCP Authorization: CIMD, Issuer Binding, PKCE, and Step-Up",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/16-mcp-security-oauth-2-1/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Stateless MCP Gateways and Registry Admission",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/17-mcp-gateways-and-registries/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "MCP Auth in Production: Issuer-Bound Enrollment and Tokens",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/18-mcp-auth-production/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "A2A Protocol",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/19-a2a-protocol/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "OpenTelemetry GenAI",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/20-opentelemetry-genai/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "LLM Routing Layer",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/21-llm-routing-layer/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Agent Skills: Portable Contract and Runtime Boundary",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/22-skills-and-agent-sdks/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Capstone: Stateless Tool Ecosystem",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/23-capstone-tool-ecosystem/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Skill Discovery and Progressive Disclosure",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/24-skill-discovery-and-progressive-disclosure/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Skill Invocation and Routing",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/25-skill-invocation-and-routing/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Skill Permissions, Sandboxes, and Trust",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/26-skill-permissions-sandboxes-and-trust/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Skill Evals, Packaging, and Portability",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/27-skill-evals-packaging-and-portability/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "MCP Tool Contracts and Content",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/28-mcp-tool-contracts-and-content/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "MCP Reliability, Cancellation, and Flow Control",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/29-mcp-reliability-cancellation-and-flow-control/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "MCP Registry Supply Chain: Admission, Drift, and Rollback",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/30-mcp-registry-supply-chain-and-drift/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "MCP Conformance Engineering: Versioning, Evidence, and Operations",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/31-mcp-conformance-versioning-and-operations/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Program Anatomy: An ELF Reader From Scratch",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/32-program-anatomy-elf-from-scratch/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Disassembly and Control Flow: From Bytes to a Graph You Can Check",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/33-disassembly-and-control-flow/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Lifting to Pseudocode: IR, SSA, and Structuring From Scratch",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/34-lifting-to-pseudocode/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Evidence, Confidence, and Unknowns in Binary Analysis",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/35-evidence-confidence-and-unknowns/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Rebuild and Prove Equal: Differential Tests, Byte Comparison, and the Evidence Loop",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/36-rebuild-and-prove-equal/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "The Reverse Engineering Landscape: History, Tool Families, and How a Decompiler Is Built",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/37-the-reverse-engineering-landscape/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Calling Conventions and Stack Frames: System V, Windows x64, and AArch64",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/38-calling-conventions-and-stack-frames/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Compiler Idioms: What Optimization Does to Your Code and How to Read It Back",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/39-compiler-idioms-and-optimization/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Linking, Loading, and Stripped Binaries: PLT, GOT, Imports, Fixups, and Function Identification",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/40-linking-loading-and-stripped-binaries/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Recovering Data and Types: Structs, Arrays, C++ Objects, and DWARF",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/41-recovering-data-and-types/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Dynamic Analysis of Your Own Program: Debuggers, Traces, and Confirming Static Claims",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/42-dynamic-analysis-of-your-own-program/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Beyond Native Code: Python, JVM, .NET, and WebAssembly Bytecode",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/43-bytecode-and-managed-formats/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Binary Diffing and Symbolic Execution: Matching Functions and Solving for Inputs",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/44-binary-diffing-and-symbolic-execution/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "AI-Assisted Reverse Engineering: LLM Decompilers, Analysis Agents, and Ground Truth",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/45-ai-assisted-reverse-engineering/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        }
+      ]
+    },
+    "14": {
+      "name": "Agent Engineering",
+      "target_done": "2027-05-24",
+      "skipped": false,
+      "lessons": [
+        {
+          "name": "The Agent Loop",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/01-the-agent-loop/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "ReWOO and Plan-and-Execute",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/02-rewoo-plan-and-execute/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Reflexion and Verbal Reinforcement Learning",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/03-reflexion-verbal-rl/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Tree of Thoughts and LATS",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/04-tree-of-thoughts-lats/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Self-Refine and CRITIC",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/05-self-refine-and-critic/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Tool Use and Function Calling",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/06-tool-use-and-function-calling/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Agent Memory — Virtual Context and Memory Paging",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/07-memory-virtual-context-memgpt/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Memory Blocks and Sleep-Time Compute",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/08-memory-blocks-sleep-time-compute/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Hybrid Memory — Vector + Graph + KV",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/09-hybrid-memory-mem0/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Skill Libraries and Lifelong Learning (Voyager)",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/10-skill-libraries-voyager/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Planning with HTN and Evolutionary Search",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/11-planning-htn-and-evolutionary/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Anthropic's Workflow Patterns",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/12-anthropic-workflow-patterns/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Stateful Graph Orchestration — Durable Execution and Checkpoints",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/13-langgraph-stateful-graphs/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "The Actor Model for Agents",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/14-autogen-actor-model/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Role-Based Agent Teams — Roles, Tasks, Processes",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/15-crewai-role-based-crews/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "OpenAI Agents SDK — Handoffs, Guardrails, Tracing",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/16-openai-agents-sdk/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "The Harness as a Library — Subagents and Session Store",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/17-claude-agent-sdk/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Production Agent Runtimes",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/18-agno-and-mastra-runtimes/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Benchmarks — SWE-bench, GAIA, AgentBench",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/19-benchmarks-swebench-gaia/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Benchmarks — WebArena and OSWorld",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/20-benchmarks-webarena-osworld/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Computer Use — Claude, OpenAI CUA, Gemini",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/21-computer-use-agents/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Voice Agents — Pipecat and LiveKit",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/22-voice-agents-pipecat-livekit/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "OpenTelemetry GenAI Semantic Conventions",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/23-otel-genai-conventions/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Agent Observability — Langfuse, Phoenix, Opik",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/24-agent-observability-platforms/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Multi-Agent Debate and Collaboration",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/25-multi-agent-debate/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Failure Modes — Why Agents Break",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/26-failure-modes-agentic/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Prompt Injection and the PVE Defense",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/27-prompt-injection-defense/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Orchestration Patterns — Supervisor, Swarm, Hierarchical",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/28-orchestration-patterns/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Production Runtimes — Queue, Event, Cron",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/29-production-runtimes/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Eval-Driven Agent Development",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/30-eval-driven-agent-development/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Agent Workbench: Why Capable Models Still Fail",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/31-agent-workbench-why-models-fail/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "The Minimal Agent Workbench",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/32-minimal-agent-workbench/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Agent Instructions as Executable Constraints",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/33-instructions-as-executable-constraints/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Repo Memory and Durable State",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/34-repo-memory-and-state/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Initialization Scripts for Agents",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/35-initialization-scripts/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Scope Contracts and Task Boundaries",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/36-scope-contracts/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Runtime Feedback Loops",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/37-runtime-feedback-loops/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Verification Gates",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/38-verification-gates/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Reviewer Agent: Separate Builder from Marker",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/39-reviewer-agent/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Multi-Session Handoff",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/40-multi-session-handoff/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "The Workbench on a Real Repo",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/41-workbench-for-real-repos/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Capstone: Ship a Reusable Agent Workbench Pack",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/42-agent-workbench-capstone/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Frame the Task Before the Agent Writes Code",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/43-frame-the-task-before-code/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Build an Evidence-Backed Execution Plan",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/44-plan-from-evidence/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Delegate Agent Work with Isolation and Merge Contracts",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/45-delegate-with-isolation/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Turn Every Agent Correction into a System Improvement",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/46-turn-feedback-into-system/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Define the Outcome Before You Choose the Output",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/47-outcomes-before-output/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Discover the Workflow People Actually Perform",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/48-discover-the-real-workflow/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Map Assumptions and Resolve the Riskiest One First",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/49-map-assumptions-and-risk/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Choose the Smallest Slice That Can Change the Decision",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/50-choose-the-smallest-testable-slice/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Write Specifications That Preserve Judgment",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/51-write-specifications-that-preserve-judgment/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Design Success Metrics Before the Result Exists",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/52-design-success-metrics/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Choose Prototype, Pilot, or Production Deliberately",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/53-prototype-pilot-or-production/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Build a Feedback Ratchet with Ownership and Retirement",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/54-build-the-feedback-ratchet/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        }
+      ]
+    },
+    "15": {
+      "name": "Autonomous Systems",
+      "target_done": "2027-06-01",
+      "skipped": false,
+      "lessons": [
+        {
+          "name": "From Chatbots to Long-Horizon Agents (METR)",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/01-long-horizon-agents/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "STaR, V-STaR, Quiet-STaR: Self-Taught Reasoning",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/02-star-family-reasoning/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "AlphaEvolve: Evolutionary Coding Agents",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/03-alphaevolve-evolutionary-coding/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Darwin Gödel Machine: Self-Modifying Agents",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/04-darwin-godel-machine/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "AI Scientist v2: Workshop-Level Research",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/05-ai-scientist-v2/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Automated Alignment Research (Anthropic AAR)",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/06-automated-alignment-research/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Recursive Self-Improvement: Capability vs Alignment",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/07-recursive-self-improvement/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Bounded Self-Improvement Designs",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/08-bounded-self-improvement/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Autonomous Coding Agent Landscape (SWE-bench, CodeAct)",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/09-coding-agent-landscape/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Permission Modes for Autonomous Agents",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/10-claude-code-permission-modes/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Browser Agents and Indirect Prompt Injection",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/11-browser-agents/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Durable Execution for Long-Running Agents",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/12-durable-execution/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Action Budgets, Iteration Caps, Cost Governors",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/13-cost-governors/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Kill Switches, Circuit Breakers, Canary Tokens",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/14-kill-switches-canaries/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "HITL: Propose-Then-Commit",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/15-propose-then-commit/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Checkpoints and Rollback",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/16-checkpoints-rollback/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Constitutional AI and Rule Overrides",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/17-constitutional-ai/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Llama Guard and Input/Output Classification",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/18-llama-guard/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Anthropic Responsible Scaling Policy v3.0",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/19-anthropic-rsp/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "OpenAI Preparedness Framework and DeepMind FSF",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/20-openai-preparedness-deepmind-fsf/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "METR Time Horizons and External Evaluation",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/21-metr-external-evaluation/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "CAIS, CAISSI (formerly CAISI), and Societal-Scale Risk",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/22-cais-caisi-societal-risk/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        }
+      ]
+    },
+    "16": {
+      "name": "Multi-Agent & Swarms",
+      "target_done": "2027-06-13",
+      "skipped": false,
+      "lessons": [
+        {
+          "name": "Why Multi-Agent",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/01-why-multi-agent/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "FIPA-ACL Heritage and Speech Acts",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/02-fipa-acl-heritage/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Communication Protocols",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/03-communication-protocols/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "The Multi-Agent Primitive Model",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/04-primitive-model/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Supervisor / Orchestrator-Worker Pattern",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/05-supervisor-orchestrator-pattern/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Hierarchical Architecture and Decomposition Drift",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/06-hierarchical-architecture/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Society of Mind and Multi-Agent Debate",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/07-society-of-mind-debate/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Role Specialization — Planner / Critic / Executor / Verifier",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/08-role-specialization/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Parallel Swarm and Networked Architectures",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/09-parallel-swarm-networks/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Group Chat and Speaker Selection",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/10-group-chat-speaker-selection/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Handoffs and Routines (Stateless Orchestration)",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/11-handoffs-and-routines/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "A2A — The Agent-to-Agent Protocol",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/12-a2a-protocol/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Shared Memory and Blackboard Patterns",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/13-shared-memory-blackboard/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Consensus and Byzantine Fault Tolerance",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/14-consensus-and-bft/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Voting, Self-Consistency, and Debate Topology",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/15-voting-debate-topology/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Negotiation and Bargaining",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/16-negotiation-bargaining/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Generative Agents and Emergent Simulation",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/17-generative-agents-simulation/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Theory of Mind and Emergent Coordination",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/18-theory-of-mind-coordination/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Swarm Optimization (PSO, ACO)",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/19-swarm-optimization-pso-aco/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "MARL — MADDPG, QMIX, MAPPO",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/20-marl-maddpg-qmix-mappo/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Agent Economies, Token Incentives, Reputation",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/21-agent-economies/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Production Scaling — Queues, Checkpoints, Durability",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/22-production-scaling-queues-checkpoints/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Failure Modes — MAST, Groupthink, Monoculture",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/23-failure-modes-mast-groupthink/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Evaluation and Coordination Benchmarks",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/24-evaluation-coordination-benchmarks/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Case Studies and 2026 State of the Art",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/25-case-studies-2026-sota/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        }
+      ]
+    },
+    "17": {
+      "name": "Infrastructure & Production",
+      "target_done": "2027-06-25",
+      "skipped": false,
+      "lessons": [
+        {
+          "name": "Managed LLM Platforms — Bedrock, Azure OpenAI, Vertex AI",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/01-managed-llm-platforms/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Inference Platform Economics — Fireworks, Together, Baseten, Modal",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/02-inference-platform-economics/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "GPU Autoscaling on Kubernetes — Karpenter, KAI Scheduler",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/03-gpu-autoscaling-kubernetes/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Serving Engine Internals — PagedAttention, Continuous Batching, Chunked Prefill",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/04-vllm-serving-internals/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "EAGLE-3 Speculative Decoding in Production",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/05-eagle3-speculative-decoding/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Prefix-Cache Serving — RadixAttention and KV Reuse",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/06-sglang-radixattention/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Hardware-Specialized Inference Compilation — FP8 and NVFP4 on Blackwell",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/07-tensorrt-llm-blackwell/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Inference Metrics — TTFT, TPOT, ITL, Goodput, P99",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/08-inference-metrics-goodput/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Production Quantization — AWQ, GPTQ, GGUF, FP8, NVFP4",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/09-production-quantization/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Cold Start Mitigation for Serverless LLMs",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/10-cold-start-mitigation/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Multi-Region LLM Serving and KV Cache Locality",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/11-multi-region-kv-locality/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Edge Inference — ANE, Hexagon, WebGPU, Jetson",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/12-edge-inference/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "LLM Observability Stack Selection",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/13-llm-observability/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Prompt Caching and Semantic Caching Economics",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/14-prompt-semantic-caching/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Batch APIs — the 50% Discount as Industry Standard",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/15-batch-apis/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Model Routing as a Cost-Reduction Primitive",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/16-model-routing/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Disaggregated Prefill/Decode — NVIDIA Dynamo and llm-d",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/17-disaggregated-prefill-decode/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Production Serving Stack — KV Offloading and Cache-Aware Routing",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/18-vllm-production-stack-lmcache/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "AI Gateways — LiteLLM, Portkey, Kong, Bifrost",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/19-ai-gateways/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Shadow, Canary, and Progressive Deployment",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/20-shadow-canary-progressive/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "A/B Testing LLM Features — GrowthBook and Statsig",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/21-ab-testing-llm-features/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Load Testing LLM APIs — k6, LLMPerf, GenAI-Perf",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/22-load-testing-llm-apis/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "SRE for AI — Multi-Agent Incident Response",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/23-sre-for-ai/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Chaos Engineering for LLM Production",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/24-chaos-engineering-llm/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Security — Secrets, PII Scrubbing, Audit Logs",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/25-security-secrets-audit/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Compliance — SOC 2, HIPAA, GDPR, EU AI Act, ISO 42001",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/26-compliance-frameworks/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "FinOps for LLMs — Unit Economics and Multi-Tenant Attribution",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/27-finops-llms/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Self-Hosted Serving Selection — Matching Engine to Hardware and Scale",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/28-self-hosted-serving-selection/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Model Demo Interfaces — From a Function to a Shareable App",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/29-model-demo-interfaces/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        }
+      ]
+    },
+    "18": {
+      "name": "Ethics, Safety & Alignment",
+      "target_done": "2027-07-06",
+      "skipped": false,
+      "lessons": [
+        {
+          "name": "Instruction-Following as Alignment Signal",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/01-instruction-following-alignment-signal/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Reward Hacking & Goodhart's Law",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/02-reward-hacking-goodhart/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Direct Preference Optimization Family",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/03-direct-preference-optimization-family/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Sycophancy as RLHF Amplification",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/04-sycophancy-rlhf-amplification/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Constitutional AI & RLAIF",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/05-constitutional-ai-rlaif/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Mesa-Optimization & Deceptive Alignment",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/06-mesa-optimization-deceptive-alignment/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Sleeper Agents — Persistent Deception",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/07-sleeper-agents-persistent-deception/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "In-Context Scheming in Frontier Models",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/08-in-context-scheming-frontier-models/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Alignment Faking",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/09-alignment-faking/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "AI Control — Safety Despite Subversion",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/10-ai-control-subversion/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Scalable Oversight & Weak-to-Strong",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/11-scalable-oversight-weak-to-strong/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Red-Teaming: PAIR & Automated Attacks",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/12-red-teaming-pair-automated-attacks/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Many-Shot Jailbreaking",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/13-many-shot-jailbreaking/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "ASCII Art & Visual Jailbreaks",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/14-ascii-art-visual-jailbreaks/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Indirect Prompt Injection",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/15-indirect-prompt-injection/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Red-Team Tooling: Garak, Llama Guard, PyRIT",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/16-red-team-tooling-garak-llamaguard-pyrit/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "WMDP & Dual-Use Capability Evaluation",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/17-wmdp-dual-use-evaluation/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Frontier Safety Frameworks — RSP, PF, FSF",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/18-frontier-safety-frameworks-rsp-pf-fsf/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Model Welfare Research",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/19-model-welfare-research/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Bias & Representational Harm",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/20-bias-representational-harm/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Fairness Criteria: Group, Individual, Counterfactual",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/21-fairness-criteria-group-individual-counterfactual/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Differential Privacy for LLMs",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/22-differential-privacy-for-llms/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Watermarking: SynthID, Stable Signature, C2PA",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/23-watermarking-synthid-stable-signature-c2pa/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Regulatory Frameworks: EU, US, UK, Korea",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/24-regulatory-frameworks-eu-us-uk-korea/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "EchoLeak & CVEs for AI",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/25-echoleak-cves-for-ai/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Model, System & Dataset Cards",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/26-model-system-dataset-cards/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Data Provenance & Training-Data Governance",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/27-data-provenance-training-governance/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Alignment Research Ecosystem: MATS, Redwood, Apollo, METR",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/28-alignment-research-ecosystem/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Moderation Systems: OpenAI, Perspective, Llama Guard",
+          "type": "Build",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/29-moderation-systems-openai-perspective-llamaguard/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Dual-Use Risk: Cyber, Bio, Chem, Nuclear",
+          "type": "Learn",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/30-dual-use-risk-cyber-bio-chem-nuclear/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        }
+      ]
+    },
+    "19": {
+      "name": "Capstone Projects",
+      "target_done": "2028-03-06",
+      "skipped": false,
+      "lessons": [
+        {
+          "name": "Terminal-Native Coding Agent",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/01-terminal-native-coding-agent/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "RAG over Codebase (Cross-Repo Semantic Search)",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/02-rag-over-codebase/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Real-Time Voice Assistant (ASR → LLM → TTS)",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/03-realtime-voice-assistant/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Multimodal Document QA (Vision-First)",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/04-multimodal-document-qa/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Autonomous Research Agent (AI-Scientist Class)",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/05-autonomous-research-agent/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "DevOps Troubleshooting Agent for Kubernetes",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/06-devops-troubleshooting-agent/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "End-to-End Fine-Tuning Pipeline",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/07-end-to-end-fine-tuning-pipeline/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Production RAG Chatbot (Regulated Vertical)",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/08-production-rag-chatbot/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Code Migration Agent (Repo-Level Upgrade)",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/09-code-migration-agent/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Multi-Agent Software Engineering Team",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/10-multi-agent-software-team/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "LLM Observability & Eval Dashboard",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/11-llm-observability-dashboard/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Video Understanding Pipeline (Scene → QA)",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/12-video-understanding-pipeline/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Stateless MCP Server with Registry and Governance",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/13-mcp-server-with-registry/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Speculative-Decoding Inference Server",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/14-speculative-decoding-server/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Constitutional Safety Harness + Red-Team Range",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/15-constitutional-safety-harness/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "GitHub Issue-to-PR Autonomous Agent",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/16-github-issue-to-pr-agent/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Personal AI Tutor (Adaptive, Multimodal)",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/17-personal-ai-tutor/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Agent Harness Loop Contract",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/20-agent-harness-loop-contract/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Tool Registry with Schema Validation",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/21-tool-registry-schema-validation/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "JSON-RPC 2.0 Over Newline-Delimited Stdio",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/22-jsonrpc-stdio-transport/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Function Call Dispatcher",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/23-function-call-dispatcher/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Plan-Execute Control Flow",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/24-plan-execute-control-flow/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Verification Gates and Observation Budget",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/25-verification-gates-observation-budget/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Sandbox Runner with Denylist and Path Jail",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/26-sandbox-runner-denylist/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Eval Harness with Fixture Tasks",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/27-eval-harness-fixture-tasks/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Observability with OTel GenAI Spans and Prometheus Metrics",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/28-observability-otel-traces/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "End-to-End Coding Agent on the Harness",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/29-end-to-end-coding-task-demo/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "BPE Tokenizer From Scratch",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/30-bpe-tokenizer-from-scratch/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Tokenized Dataset with Sliding Window",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/31-tokenized-dataset-sliding-window/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Token and Positional Embeddings",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/32-token-positional-embeddings/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Multi-Head Self-Attention",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/33-multihead-self-attention/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Transformer Block from Scratch",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/34-transformer-block/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "GPT Model Assembly",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/35-gpt-model-assembly/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Training Loop and Evaluation",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/36-training-loop-eval/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Loading Pretrained Weights",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/37-loading-pretrained-weights/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Classifier Fine-Tuning by Head Swap",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/38-classifier-finetuning/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Instruction Tuning by Supervised Fine-Tuning",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/39-instruction-tuning-sft/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Direct Preference Optimization from Scratch",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/40-dpo-from-scratch/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Full Evaluation Pipeline",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/41-eval-pipeline/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Large Corpus Downloader",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/42-large-corpus-downloader/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "HDF5 Tokenized Corpus",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/43-hdf5-tokenized-corpus/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Cosine LR with Linear Warmup",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/44-cosine-lr-warmup/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Gradient Clipping and Mixed Precision",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/45-gradient-clipping-amp/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Gradient Accumulation",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/46-gradient-accumulation/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Checkpoint Save and Resume",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/47-checkpoint-save-resume/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Distributed Data Parallel and FSDP from Scratch",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/48-distributed-fsdp-ddp/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Language Model Evaluation Harness",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/49-lm-eval-harness/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Hypothesis Generator",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/50-hypothesis-generator/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Literature Retrieval",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/51-literature-retrieval/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Experiment Runner",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/52-experiment-runner/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Result Evaluator",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/53-result-evaluator/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Paper Writer",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/54-paper-writer/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Critic Loop",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/55-critic-loop/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Iteration Scheduler",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/56-iteration-scheduler/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "End-to-End Research Demo",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/57-end-to-end-research-demo/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Vision Encoder Patches",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/58-vision-encoder-patches/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Vision Transformer Encoder",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/59-vit-transformer/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Projection Layer for Modality Alignment",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/60-projection-layer-modality-align/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Cross-Attention Fusion",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/61-cross-attention-fusion/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Vision-Language Pretraining",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/62-vision-language-pretraining/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Multimodal Evaluation",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/63-multimodal-eval/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Chunking Strategies, Compared",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/64-chunking-strategies-advanced/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Hybrid Retrieval with BM25 and Dense Embeddings",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/65-hybrid-retrieval-bm25-dense/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Cross-Encoder Reranker",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/66-reranker-cross-encoder/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Query Rewriting: HyDE, Multi-Query, and Decomposition",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/67-query-rewriting-hyde/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "RAG Evaluation: Precision, Recall, MRR, nDCG, Faithfulness, Answer Relevance",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/68-rag-eval-precision-recall/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "End-to-End RAG System",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/69-end-to-end-rag-system/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Task Spec Format",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/70-task-spec-format/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Classical Metrics",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/71-classical-metrics/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Code Exec Metric",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/72-code-exec-metric/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Perplexity and Calibration",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/73-perplexity-calibration/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Leaderboard Aggregation",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/74-leaderboard-aggregation/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "End-to-End Eval Runner",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/75-end-to-end-eval-runner/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Collective Ops From Scratch",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/76-collective-ops-from-scratch/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Data Parallel DDP From Scratch",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/77-data-parallel-ddp/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "ZeRO Optimizer State Sharding",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/78-zero-parameter-sharding/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Pipeline Parallel and Bubble Analysis",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/79-pipeline-parallel/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Sharded Checkpoint and Atomic Resume",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/80-checkpoint-sharded-resume/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "End-to-End Distributed Training",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/81-end-to-end-distributed-train/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Jailbreak Taxonomy",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/82-jailbreak-taxonomy/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Prompt Injection Detector",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/83-prompt-injection-detector/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Refusal Evaluation",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/84-refusal-evaluation/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Content Classifier Integration",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/85-content-classifier-integration/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "Constitutional Rules Engine",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/86-constitutional-rules-engine/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        },
+        {
+          "name": "End-to-End Safety Gate",
+          "type": "Capstone",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/87-end-to-end-safety-gate/",
+          "local": null,
+          "done": false,
+          "completed_on": null
+        }
+      ]
+    }
+  },
+  "totals": {
+    "scheduled_lessons": 525,
+    "skipped_lessons": 17,
+    "completed": 0
+  }
+}
